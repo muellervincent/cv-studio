@@ -1,0 +1,57 @@
+# =============================================================================
+# Public Sidebar Modern Showcase Style – Left Cool Slate & Sans-Serif Theme
+# =============================================================================
+
+layout_preset: sidebar-modern             # Two-column layout with full-height tinted sidebar
+paper: a4                                 # Target page format ("a4", "us-letter", "a5", or "WxH" mm)
+sidebar_position: left                    # Left-hand tinted sidebar
+sidebar_heading_2_rule: true              # Clean underline beneath sidebar section headings
+show_symbols: true                        # Render vector SVG icons alongside contact entries
+default_bullet_style: disc                # Default bullet prefix for lists unless overridden
+
+margins:                                  # Outer page margins + main/sidebar inner seam margins (pt)
+  top_points: 20.0                        # Top margin shared across main and sidebar
+  bottom_points: 20.0                     # Bottom margin shared across main and sidebar
+  left_points: 22.0                       # Outer left page margin
+  right_points: 22.0                      # Outer right page margin
+  main_inner_points: 16.0                 # Inner margin of main column next to sidebar seam
+  sidebar_inner_points: 16.0              # Inner margin of sidebar next to main column
+
+colors:                                   # Neutral cool slate palette
+  page_background: "#FFFFFF"              # Main column background
+  sidebar_background: "#EEF2F6"           # Cool light slate sidebar fill
+  accent: "#2C4A63"                       # Slate blue accent for symbols and headings
+  text_primary: "#161B22"                 # Primary heading ink
+  text_secondary: "#4B5563"               # Secondary muted ink
+  rule: "#DCE2EA"                         # Divider rule stroke color
+
+typography:                               # Clean sans-serif hierarchy shared across main & sidebar
+  font_families:                          # Ordered font fallback list
+    - "Montserrat"
+    - "Inter"
+    - "Avenir Next"
+  heading_1:
+    size_points: 21.5                     # Display name size
+    uppercase: false
+    letter_spacing_em: -0.01
+    no_wrap: true                         # Prevent name from wrapping onto two lines
+  heading_2:
+    size_points: 12.2                     # Section heading size
+    uppercase: true
+    letter_spacing_em: 0.05
+    color: "#1F3A52"
+    rule_below: true
+    rule_color: "#DCE2EA"
+    rule_thickness_points: 0.8
+    rule_offset_top_points: 3.5
+    no_wrap: false                        # Allow multi-word sidebar section titles to wrap cleanly
+  body_size_points: 9.6                   # Baseline body font size
+  hyphenate_body: false                   # Disable mid-word hyphenation in body text
+  hyphenate_sidebar_headings: true        # Allow hyphenation in narrow sidebar headings if needed
+
+auto_layout:                              # Multi-stage fit-to-page solver
+  enabled: true
+  fit_mode: fill_page                     # Compress or expand uniformly to fill target_pages
+  target_pages: 1                         # Target single-page resume
+  fill_target_min: 0.93                   # Fill at least 93% of the usable column height
+  fill_target_max: 0.99                   # Never overflow past 100%

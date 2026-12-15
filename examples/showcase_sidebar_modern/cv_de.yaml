@@ -1,0 +1,100 @@
+# Pure content data for the Marieke Vogt showcase (layout-agnostic).
+
+language: de
+
+metadata:
+  title: "Lebenslauf – Marieke Vogt"
+  author: "Marieke Vogt"
+
+content:
+  identity:
+    full_name: "Marieke Vogt, M.Sc."
+
+  portrait:
+    path: "portrait_placeholder.svg"
+    crop_focus_x: 0.50
+    crop_focus_y: 0.25
+    zoom: 1.0
+
+  contact:
+    phone:
+      symbol: phone
+      text: "+49 40 0000 000"
+      url: "tel:+49400000000"
+    email:
+      symbol: mail
+      text: "marieke.vogt@example.org"
+      url: "mailto:marieke.vogt@example.org"
+    address:
+      symbol: pin
+      text: "Elbchaussee 42, 22765 Hamburg, Deutschland"
+    website:
+      symbol: globe
+      text: "mariekevogt.example.org"
+      url: "https://example.org"
+    linkedin:
+      symbol: linkedin
+      text: "linkedin.com/in/marieke-vogt"
+      url: "https://linkedin.com"
+
+  profile_summary: >-
+    Architektin für nachhaltigen Holzhybridbau und klimaneutrale Quartiersentwicklung mit sieben Jahren Praxiserfahrung zwischen Entwurf, BIM-Koordination und Bauleitung öffentlicher Bildungsbauten.
+
+  experience:
+    title: "Berufserfahrung"
+    hamburg_studio:
+      role: "Projektleitende Architektin – Holzhybridbau"
+      period: "2023–Heute"
+      company: "Nordwerk Architektur GmbH, Hamburg"
+      highlights:
+        - "Gesamtprojektleitung für zwei viergeschossige Schulneubauten in modularer Brettsperrholz-Bauweise (LP 2–8)."
+        - "Einführung durchgängiger Lebenszyklus-Ökobilanzen (LCA) direkt im parametrischen Entwurfsmodell."
+    munich_office:
+      role: "Architektin & BIM-Koordinatorin"
+      period: "2020–2023"
+      company: "Bauer & Lindner Architekten, München"
+      highlights:
+        - "Fachkoordination von Tragwerk, TGA und Brandschutz für genossenschaftliche Wohnungsbauprojekte."
+        - "Standardisierung von Detailkatalogen für rückbaufähige Fassadenelemente."
+    copenhagen_internship:
+      role: "Junior Architect (Auslandsjahr)"
+      period: "2019–2020"
+      company: "Fjord Spatial Studio, Kopenhagen"
+      highlights:
+        - "Mitarbeit an Wettbewerben für urbane Hafenkonversion und zirkuläre Baustoffkataster."
+        - "Erstellung physischer und digitaler Holzbaumodelle sowie Ausarbeitung von Fassadenschnitten."
+
+  education:
+    title: "Ausbildung"
+    munich_msc:
+      degree: "M.Sc. Architektur – Ressourcenschonendes Bauen"
+      period: "2017–2019"
+      university: "Technische Universität München"
+      note: "Masterarbeit mit Auszeichnung über serielle Sanierungsfassaden für Nachkriegsbauten."
+    aachen_bsc:
+      degree: "B.Sc. Architektur"
+      period: "2014–2017"
+      university: "RWTH Aachen University"
+      note: "Auslandssemester an der ETH Lausanne (EPFL) mit Fokus auf Holztragwerke."
+
+  skills:
+    software:
+      title: "BIM & Software"
+      items:
+        - "Archicad & Revit (BIM)"
+        - "Rhino 3D & Grasshopper"
+        - "One Click LCA"
+        - "V-Ray & Enscape"
+    competencies:
+      title: "Schwerpunkte"
+      items:
+        - "HOAI Leistungsphasen 1–8"
+        - "Holzhybrid- & Modulbau"
+        - "DGNB-Zertifizierung"
+        - "Öffentliche Vergabeverfahren"
+    languages:
+      title: "Sprachen"
+      items:
+        - "Deutsch (Muttersprache)"
+        - "Englisch (Verhandlungssicher)"
+        - "Dänisch (Grundkenntnisse)"

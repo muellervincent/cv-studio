@@ -1,0 +1,133 @@
+# Declarative mapping placing Marieke Vogt's content into left-sidebar modern regions.
+
+regions:
+  sidebar:
+    - id: sidebar_portrait
+      keep_together: true
+      elements:
+        - type: image
+          image_ref: "portrait"
+          aspect_ratio: 0.82
+          radius_points: 4.0
+
+    - id: sidebar_contact
+      keep_together: true
+      elements:
+        - type: contact
+          orientation: vertical
+          items_ref:
+            - "contact.phone"
+            - "contact.email"
+            - "contact.address"
+            - "contact.website"
+            - "contact.linkedin"
+
+    - id: sidebar_software
+      keep_together: true
+      elements:
+        - type: heading
+          level: 2
+          text_ref: "skills.software.title"
+        - type: list
+          bullet_style: disc
+          items_ref: "skills.software.items"
+
+    - id: sidebar_competencies
+      keep_together: true
+      elements:
+        - type: heading
+          level: 2
+          text_ref: "skills.competencies.title"
+        - type: list
+          bullet_style: disc
+          items_ref: "skills.competencies.items"
+
+    - id: sidebar_languages
+      keep_together: true
+      elements:
+        - type: heading
+          level: 2
+          text_ref: "skills.languages.title"
+        - type: list
+          bullet_style: disc
+          items_ref: "skills.languages.items"
+
+  main:
+    - id: header_identity
+      keep_together: true
+      elements:
+        - type: heading
+          level: 1
+          text_ref: "identity.full_name"
+          no_wrap: true
+        - type: paragraph
+          text_ref: "profile_summary"
+
+    - id: experience_hamburg
+      keep_together: true
+      elements:
+        - type: heading
+          level: 2
+          text_ref: "experience.title"
+        - type: split_row
+          left_ref: "experience.hamburg_studio.role"
+          right_ref: "experience.hamburg_studio.period"
+        - type: heading
+          level: 4
+          text_ref: "experience.hamburg_studio.company"
+        - type: list
+          bullet_style: disc
+          items_ref: "experience.hamburg_studio.highlights"
+
+    - id: experience_munich
+      keep_together: true
+      elements:
+        - type: split_row
+          left_ref: "experience.munich_office.role"
+          right_ref: "experience.munich_office.period"
+        - type: heading
+          level: 4
+          text_ref: "experience.munich_office.company"
+        - type: list
+          bullet_style: disc
+          items_ref: "experience.munich_office.highlights"
+
+    - id: experience_copenhagen
+      keep_together: true
+      elements:
+        - type: split_row
+          left_ref: "experience.copenhagen_internship.role"
+          right_ref: "experience.copenhagen_internship.period"
+        - type: heading
+          level: 4
+          text_ref: "experience.copenhagen_internship.company"
+        - type: list
+          bullet_style: disc
+          items_ref: "experience.copenhagen_internship.highlights"
+
+    - id: education_munich
+      keep_together: true
+      elements:
+        - type: heading
+          level: 2
+          text_ref: "education.title"
+        - type: split_row
+          left_ref: "education.munich_msc.degree"
+          right_ref: "education.munich_msc.period"
+        - type: heading
+          level: 4
+          text_ref: "education.munich_msc.university"
+        - type: paragraph
+          text_ref: "education.munich_msc.note"
+
+    - id: education_aachen
+      keep_together: true
+      elements:
+        - type: split_row
+          left_ref: "education.aachen_bsc.degree"
+          right_ref: "education.aachen_bsc.period"
+        - type: heading
+          level: 4
+          text_ref: "education.aachen_bsc.university"
+        - type: paragraph
+          text_ref: "education.aachen_bsc.note"

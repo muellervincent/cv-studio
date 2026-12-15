@@ -1,0 +1,95 @@
+# Pure content data for the Dr. Clara Lindqvist showcase (with academic/industry profiles).
+
+language: en
+
+metadata:
+  title: "Curriculum Vitae – Dr. Clara Lindqvist"
+  author: "Dr. Clara Lindqvist"
+
+profiles:
+  academic:
+    include_tags: ["academic", "core"]
+    paper: us-letter
+  industry:
+    include_tags: ["industry", "core"]
+    exclude_tags: ["teaching_only"]
+    paper: us-letter
+
+content:
+  identity:
+    full_name: "Clara Lindqvist, Ph.D."
+
+  contact:
+    email:
+      symbol: mail
+      text: "clara.lindqvist@example.edu"
+      url: "mailto:clara.lindqvist@example.edu"
+    website:
+      symbol: globe
+      text: "claralindqvist.example.org"
+      url: "https://example.org"
+    linkedin:
+      symbol: linkedin
+      text: "linkedin.com/in/clara-lindqvist"
+      url: "https://linkedin.com"
+    orcid:
+      symbol: orcid
+      text: "0000-0001-0000-0000"
+
+  profile_summary: >-
+    Urban economist and spatial policy researcher examining transit-oriented housing markets, municipal decarbonization finance, and causal panel econometrics across European metropolitan regions.
+
+  education:
+    title: "Education"
+    london_phd:
+      title_with_institution: "London School of Economics — Ph.D. in Urban Economics"
+      period: "2020 – 2024"
+      subtitle: "Dissertation: Transit Accessibility, Zoning Elasticity, and Municipal Housing Supply"
+    amsterdam_msc:
+      title_with_institution: "University of Amsterdam — M.Sc. Spatial & Transport Economics"
+      period: "2018 – 2020"
+      note: "Graduated cum laude; awarded the European Regional Science Association Master Thesis Prize."
+
+  experience:
+    title: "Research & Policy Experience"
+    vienna_fellow:
+      title_with_institution: "Danube Institute for Urban Policy — Senior Research Fellow"
+      period: "2024 – Present"
+      description: >-
+        Lead econometric impact evaluations of regional rail investments and municipal district-heating subsidies across 34 Central European cities, advising public finance ministries on cost-benefit models.
+    copenhagen_internship:
+      title_with_institution: "Nordic Transit Analytics — Quantitative Policy Analyst (Intern)"
+      period: "Summer 2023"
+      description: >-
+        Constructed open spatial accessibility indices combining census microdata with GTFS transit timetables to assess commuter equity impacts.
+
+  teaching:
+    title: "Teaching & Supervision"
+    london_course:
+      title_with_institution: "Applied Spatial Econometrics & Causal Inference (LSE)"
+      period: "2021 – 2023"
+      note: "Led weekly R and Stata lab sessions and supervised 7 M.Sc. policy dissertations."
+
+  publications:
+    title: "Selected Publications"
+    items:
+      - "Lindqvist C, et al. (2025). Upzoning Around Commuter Rail: Evidence from Four Metro Corridors. Journal of Urban Economics."
+      - "Lindqvist C, Novak M (2024). Carbon Pricing Incidence Across Municipal Heating Networks. Regional Science and Urban Economics."
+
+  skills:
+    title: "Methods & Tools"
+    econometrics:
+      title: "Econometrics & GIS"
+      items:
+        - "R (fixest, sf)"
+        - "Stata"
+        - "QGIS"
+        - "PostGIS"
+        - "Causal Panel Models"
+    data_and_reporting:
+      title: "Data & Publishing"
+      items:
+        - "SQL"
+        - "Quarto"
+        - "Typographic Reports"
+        - "European Open Data Standards"

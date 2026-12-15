@@ -1,0 +1,102 @@
+# Declarative mapping for Dr. Clara Lindqvist in editorial-classic layout (preserving profile tags).
+
+regions:
+  header:
+    - id: top_identity
+      keep_together: true
+      tags: ["core"]
+      elements:
+        - type: heading
+          level: 1
+          text_ref: "identity.full_name"
+        - type: contact
+          orientation: inline
+          items_ref:
+            - "contact.email"
+            - "contact.website"
+            - "contact.linkedin"
+            - "contact.orcid"
+
+  main:
+    - id: summary
+      keep_together: true
+      tags: ["core"]
+      elements:
+        - type: paragraph
+          text_ref: "profile_summary"
+
+    - id: education
+      keep_together: true
+      tags: ["core"]
+      elements:
+        - type: heading
+          level: 2
+          text_ref: "education.title"
+        - type: split_row
+          left_ref: "education.london_phd.title_with_institution"
+          right_ref: "education.london_phd.period"
+        - type: heading
+          level: 4
+          text_ref: "education.london_phd.subtitle"
+        - type: split_row
+          left_ref: "education.amsterdam_msc.title_with_institution"
+          right_ref: "education.amsterdam_msc.period"
+        - type: paragraph
+          text_ref: "education.amsterdam_msc.note"
+
+    - id: experience
+      keep_together: true
+      tags: ["core"]
+      elements:
+        - type: heading
+          level: 2
+          text_ref: "experience.title"
+        - type: split_row
+          left_ref: "experience.vienna_fellow.title_with_institution"
+          right_ref: "experience.vienna_fellow.period"
+        - type: paragraph
+          text_ref: "experience.vienna_fellow.description"
+        - type: split_row
+          left_ref: "experience.copenhagen_internship.title_with_institution"
+          right_ref: "experience.copenhagen_internship.period"
+        - type: paragraph
+          text_ref: "experience.copenhagen_internship.description"
+
+    - id: teaching
+      keep_together: true
+      tags: ["academic", "teaching_only"]
+      elements:
+        - type: heading
+          level: 2
+          text_ref: "teaching.title"
+        - type: split_row
+          left_ref: "teaching.london_course.title_with_institution"
+          right_ref: "teaching.london_course.period"
+        - type: paragraph
+          text_ref: "teaching.london_course.note"
+
+    - id: publications
+      keep_together: true
+      tags: ["academic"]
+      elements:
+        - type: heading
+          level: 2
+          text_ref: "publications.title"
+        - type: list
+          bullet_style: disc
+          items_ref: "publications.items"
+
+    - id: skills
+      keep_together: true
+      tags: ["core", "industry"]
+      elements:
+        - type: heading
+          level: 2
+          text_ref: "skills.title"
+        - type: list
+          bullet_style: none
+          item_refs:
+            - ref: "skills.econometrics.items"
+              prefix_ref: "skills.econometrics.title"
+            - ref: "skills.data_and_reporting.items"
+              prefix_ref: "skills.data_and_reporting.title"

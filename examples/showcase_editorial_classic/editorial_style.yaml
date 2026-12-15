@@ -1,0 +1,34 @@
+# =============================================================================
+# Public Editorial Classic Showcase Style – Botanical Green Serif Theme
+# =============================================================================
+
+layout_preset: editorial-classic          # Single-column academic CV preset
+paper: us-letter                          # US Letter page dimensions
+show_symbols: true                        # Display inline contact icons in the header
+default_bullet_style: disc                # Standard disc prefix for list items
+
+typography:                               # Classic editorial serif font stack
+  font_families:
+    - "EB Garamond"                       # Primary book-style serif font
+    - "Libertinus Serif"                  # Fallback OpenType serif font
+  heading_1:
+    size_points: 23.0                     # Candidate display name
+    weight: "semibold"
+    uppercase: false
+    no_wrap: true                         # Keep name on one line
+  heading_2:
+    size_points: 12.2
+    uppercase: false                      # Title Case headings with clean rule below
+    letter_spacing_em: 0.015
+    color: "#244739"
+    rule_below: true
+    rule_color: "#D3D8D4"
+  body_size_points: 10.2                  # Baseline prose size
+  hyphenate_body: false                   # Clean ragged-right edges without mid-word splits
+
+auto_layout:                              # Fit-to-page optimization
+  enabled: true
+  fit_mode: fill_page                     # Fill target page cleanly
+  target_pages: 1                         # Single-page output
+  fill_target_min: 0.92                   # Lower target fill bound
+  fill_target_max: 0.99                   # Prevent overflow onto page 2

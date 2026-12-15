@@ -1,0 +1,87 @@
+"""Core document models, style configuration, resource resolution, and media."""
+
+from __future__ import annotations
+
+from cv_studio.core.document_models import (
+    BlockElement,
+    ContactElement,
+    ContactItem,
+    CvDocument,
+    DividerElement,
+    DocumentMetadata,
+    GenericBlock,
+    HeadingElement,
+    ImageElement,
+    ListElement,
+    ParagraphElement,
+    ProfileDefinition,
+    RegionMappingDocument,
+    SplitRowElement,
+)
+from cv_studio.core.loader import (
+    apply_profile,
+    apply_region_mapping,
+    deep_merge_dictionaries,
+    export_json_schemas,
+    load_cv_document,
+    load_region_mapping,
+    load_style_configuration,
+)
+from cv_studio.core.media import MediaProcessor
+from cv_studio.core.resources import (
+    ResourceResolver,
+    discover_workspace_root,
+    get_bundled_resources_directory,
+)
+from cv_studio.core.style_models import (
+    AutoLayoutConfiguration,
+    ColorPalette,
+    DividerStyle,
+    HeadingStyle,
+    ImageStyle,
+    PageMargins,
+    PaperFormat,
+    SpacingConfiguration,
+    StyleConfiguration,
+    TypographyConfiguration,
+    parse_paper_format,
+)
+
+__all__ = [
+    "AutoLayoutConfiguration",
+    "BlockElement",
+    "ColorPalette",
+    "ContactElement",
+    "ContactItem",
+    "CvDocument",
+    "DividerElement",
+    "DividerStyle",
+    "DocumentMetadata",
+    "GenericBlock",
+    "HeadingElement",
+    "HeadingStyle",
+    "ImageElement",
+    "ImageStyle",
+    "ListElement",
+    "MediaProcessor",
+    "PageMargins",
+    "PaperFormat",
+    "ParagraphElement",
+    "ProfileDefinition",
+    "RegionMappingDocument",
+    "ResourceResolver",
+    "SpacingConfiguration",
+    "SplitRowElement",
+    "StyleConfiguration",
+    "TypographyConfiguration",
+    "apply_profile",
+    "apply_region_mapping",
+    "deep_merge_dictionaries",
+    "discover_workspace_root",
+    "export_json_schemas",
+    "get_bundled_resources_directory",
+    "load_cv_document",
+    "load_region_mapping",
+    "load_style_configuration",
+    "parse_paper_format",
+]

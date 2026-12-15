@@ -1,0 +1,107 @@
+language: en
+
+metadata:
+  title: "CV – Jonas Hartmann"
+  author: "Jonas Hartmann"
+
+regions:
+  header:
+    - id: banner_identity
+      keep_together: true
+      elements:
+        - type: heading
+          level: 1
+          text: "Jonas Hartmann"
+        - type: heading
+          level: 4
+          text: "Staff Platform Engineer · Distributed Data Systems & Cloud Infrastructure"
+        - type: paragraph
+          text: >-
+            Designing fault-tolerant event streaming architectures, multi-region Kubernetes platforms, and high-throughput storage engines for financial and logistics workloads.
+        - type: contact
+          orientation: inline
+          items:
+            - symbol: mail
+              text: "jonas.hartmann@example.dev"
+              url: "mailto:jonas.hartmann@example.dev"
+            - symbol: phone
+              text: "+49 40 2345 6789"
+            - symbol: pin
+              text: "Hamburg & Stockholm"
+            - symbol: github
+              text: "github.com/jhartmann"
+              url: "https://github.com/example"
+
+  left:
+    - id: experience_heading
+      keep_together: true
+      elements:
+        - type: heading
+          level: 2
+          text: "Experience"
+        - type: split_row
+          left_text: "Nordic Freight Cloud — Staff Infrastructure Engineer"
+          right_text: "2023 – Present"
+        - type: paragraph
+          text: >-
+            Architected an active-active Kafka and PostgreSQL ingestion cluster across three European availability zones, sustaining 140k events/sec at p99 latency under 18 ms.
+
+    - id: exp_prev
+      keep_together: true
+      elements:
+        - type: split_row
+          left_text: "Hafenwerk Telemetry — Senior Backend Engineer"
+          right_text: "2020 – 2023"
+        - type: paragraph
+          text: >-
+            Led the Go and Rust telemetry pipeline rewrite and cut cloud compute expenditure by 46% through custom autoscaling and tiered object storage compaction.
+
+    - id: education
+      keep_together: true
+      elements:
+        - type: heading
+          level: 2
+          text: "Education"
+        - type: heading
+          level: 4
+          text: "Karlsruhe Institute of Technology"
+        - type: heading
+          level: 3
+          text: "M.Sc. Computer Science (With Distinction)"
+        - type: paragraph
+          text: "Focus on Distributed Systems, Database Internals, and Fault-Tolerant Networking."
+
+  right:
+    - id: banner_photo
+      keep_together: true
+      elements:
+        - type: image
+          path: "portrait_placeholder.svg"
+          aspect_ratio: 0.90
+          radius_points: 8.0
+          max_width_percent: 82.0
+
+    - id: core_skills
+      keep_together: true
+      elements:
+        - type: heading
+          level: 2
+          text: "Core Stack"
+        - type: list
+          items:
+            - "Go, Rust & TypeScript"
+            - "Kubernetes & Terraform"
+            - "PostgreSQL & Apache Kafka"
+            - "Prometheus & OpenTelemetry"
+
+    - id: languages
+      keep_together: true
+      elements:
+        - type: heading
+          level: 2
+          text: "Languages"
+        - type: list
+          items:
+            - "German (Native)"
+            - "English (Full Professional)"
+            - "Swedish (Conversational)"

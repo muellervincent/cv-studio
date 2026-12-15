@@ -1,0 +1,25 @@
+# =============================================================================
+# Public Top Banner Split Showcase Style (Compact 2-File Mode)
+# =============================================================================
+
+layout_preset: top-banner-split           # Top tinted header banner over balanced two-column body
+paper: a4                                 # DIN A4 page format
+show_symbols: true                        # Render vector SVG icons alongside inline contact items
+
+margins:                                  # Outer page margins and inner seam spacing between left/right columns (pt)
+  top_points: 22.0                        # Top page margin
+  bottom_points: 22.0                     # Bottom page margin
+  left_points: 24.0                       # Left outer page margin
+  right_points: 24.0                      # Right outer page margin
+  main_inner_points: 11.0                 # Inner padding on the left column toward the center gutter
+  sidebar_inner_points: 11.0              # Inner padding on the right column toward the center gutter
+
+typography:                               # Crisp sans-serif hierarchy
+  font_families:
+    - "Inter"                             # Primary UI/editorial sans-serif
+    - "Avenir Next"                       # macOS fallback font
+  heading_1:
+    size_points: 22.0                     # Banner display name size
+    no_wrap: true                         # Keep name on a single line
+  body_size_points: 9.8                   # Baseline body font size
+  hyphenate_body: false                   # Disable mid-word hyphenation in body text

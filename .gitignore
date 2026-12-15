@@ -1,0 +1,33 @@
+# Python and uv environment
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+.venv/
+build/
+dist/
+
+# Quality tooling and test caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ty_cache/
+.coverage
+htmlcov/
+
+# Secrets and local configuration
+.env
+.env.*
+*.key
+*.pem
+credentials*.toml
+
+# Engine caches and generated outputs
+.cv-studio-cache/
+output/
+examples/*/output/
+
+# OS metadata
+.DS_Store
+._*
